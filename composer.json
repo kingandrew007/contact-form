@@ -1,0 +1,12 @@
+{
+    "name": "smartform/contact-form",
+    "description": "Premium Contact Form System with CRM Integration",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "giggsey/libphonenumber-for-php": "^8.0"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

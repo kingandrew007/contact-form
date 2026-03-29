@@ -1,0 +1,24 @@
+# Composer
+vendor/
+composer.phar
+
+# Logs and Storage
+logs/*.log
+storage/*.json
+!storage/.gitkeep
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*.local
